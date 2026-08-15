@@ -1,3 +1,6 @@
+
+</think>
+
 # A Simple TODO ChatGPT Plugin
 
 This is a proof-of-concept for a ToDo ChatGPT Plugin, implemented using Python.
@@ -96,7 +99,7 @@ Here is `manifest.json`. Replace `<YOUR_SERVER>` in `https://<YOUR_SERVER>/opena
 
 9. Restart again to deploy the app.
 
-10. Access the `https://<SERVER NAME>/openapi.json` to get OpenAPI specification.
+10. Access the `https://<SERVER NAME>/openapi.yaml` to get OpenAPI specification.
 
 I got the specification like this:
 ```
